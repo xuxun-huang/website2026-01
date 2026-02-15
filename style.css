@@ -1,0 +1,51 @@
+  /* 改變整個網頁的身體 (body) */
+  body {
+    background-color: #1e1e1e; /* 換上深灰色的背景，讓視覺更聚焦 */
+    color: #f5f5f5; /* 柔和的亮白字體，對比度高但不刺眼 */
+    font-family: 'Helvetica Neue', Arial, sans-serif; /* 換上乾淨的無襯線字體 */
+    text-align: center; /* 讓所有內容水平置中 */
+    padding-top: 10vh; /* 在畫面上方留出完美的呼吸空間 (留白) */
+  }
+
+  /* 針對最大的標題 (h1) 進行特別設計 */
+  h1 {
+    color: #ffcc00; /* 賦予主標題搶眼的暖黃色重點 */
+    letter-spacing: 2px; /* 稍微拉開字距，提升整體質感 */
+  }
+  /* 針對圖片 (img) 進行排版與設計 */
+  img {
+    max-width: 100%; /* 魔法指令：讓圖片最大只能跟著螢幕寬度縮放，絕對不會超出版面 */
+    width: 600px; /* 設定一個我們覺得好看的基礎寬度 */
+    margin-top: 30px; /* 與上方的文字推開一點呼吸空間 */
+    border-radius: 16px; /* 加上現代 UI 設計最愛的柔和圓角 */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* 加上一層深邃的陰影，讓照片有浮起來的立體感 */
+  }
+
+  /* --- 按鈕基礎設計 --- */
+.portfolio-btn {
+  display: inline-block; /* 讓按鈕可以設定寬高與邊距 */
+  margin-top: 40px;
+  padding: 14px 36px; /* 上下 14px，左右 36px 的舒適內邊距 */
+  background-color: #ffcc00; /* 與剛剛的 h1 標題顏色呼應 */
+  color: #1e1e1e; /* 深色的文字，產生強烈對比 */
+  text-decoration: none; /* 魔法指令：去除超連結預設的醜醜底線 */
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 50px; /* 變成現代 UI 常見的圓角膠囊形狀 */
+  
+  /* 這是微動畫的靈魂：讓所有狀態變化都帶有 0.3 秒的滑順過渡效果 */
+  transition: all 0.3s ease; 
+}
+
+/* --- 當滑鼠移過去 (Hover) 時的狀態 --- */
+.portfolio-btn:hover {
+  background-color: #ffdb4d; /* 顏色稍微變亮 */
+  transform: translateY(-4px); /* 往上浮起 4 像素 */
+  box-shadow: 0 8px 20px rgba(255, 204, 0, 0.4); /* 產生與按鈕同色的發光陰影 */
+}
+
+/* --- 當滑鼠點擊按壓 (Active) 時的狀態 --- */
+.portfolio-btn:active {
+  transform: translateY(1px) scale(0.98); /* 往下壓，並且稍微縮小 2%，模擬真實的物理按壓感 */
+  box-shadow: 0 2px 5px rgba(255, 204, 0, 0.4); /* 陰影縮小 */
+}
